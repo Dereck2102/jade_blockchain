@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "ethers": "6.17.0",
-    "solc": "0.8.39"
+    "solc": "0.9.0"
   },
   "overrides": {
     "tmp": "0.2.7",
