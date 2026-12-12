@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Demostración reproducible de eventos encadenados y anclaje"
 requires-python = ">=3.12"
 dependencies = [
-    "cryptography==51.0.0",
+    "cryptography==51.0.1",
     "cffi==2.1.1",
     "pycparser==3.12",
 ]
